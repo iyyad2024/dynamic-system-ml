@@ -1,0 +1,14 @@
+# Dynamic System Identification - Python Dependencies
+
+# Data processing and numerical computing
+numpy>=1.19.0
+
+# Machine learning
+scikit-learn>=0.24.0
+
+# Visualization
+matplotlib>=3.3.0
+
+# Optional: For Jupyter notebooks
+jupyter>=1.0.0
+ipython>=7.0.0
